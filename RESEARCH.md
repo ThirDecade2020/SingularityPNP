@@ -1,0 +1,56 @@
+# SingularityPNP — Research Registry
+
+## Mission
+
+Worldwide collaborative mathematical research toward resolving P versus NP.
+
+## Research Classification
+
+| Prefix | Classification |
+|---|---|
+| SL | Singularity Lemma |
+| ST | Singularity Theorem |
+| SC | Singularity Conjecture |
+| SA | Singularity Algorithm |
+| SE | Singularity Experiment |
+| SX | Singularity Counterexample |
+| SV | Singularity Verification |
+| SD | Singularity Discovery |
+| SH | Singularity Challenge |
+| SR | Singularity Correction |
+
+## Mathematical Registry
+
+| Identifier | Title | Status |
+|---|---|---|
+| SL-0001 | Exact Existential Elimination | Internally proven |
+| SL-0002 | Dependency-Aware Elimination | Internally proven |
+| SL-0003 | Baseline Representation Bound | Internally proven |
+| SL-0004 | Recursive Rewriting Termination | Internally proven |
+| SL-0005 | Recursive Rewriting Invocation Bound | Internally proven; corrected |
+| SL-0006 | DAG-Unfolding Separation | Internally proven |
+| SL-0007 | Boolean Rewriting Semantic Correctness | Draft |
+| SH-0001 | Universal Polynomial Representation | Open |
+
+## Research Record
+
+https://github.com/ThirDecade2020/SingularityPNP/issues/1
+
+## Research Principles
+
+- Permanent research identifiers.
+- Public mathematical evidence.
+- Reproducible computational experiments.
+- Independent verification.
+- Transparent corrections.
+- Contributor attribution.
+- No unsupported novelty or breakthrough claims.
+
+## Current Status
+
+P versus NP remains unresolved.
+Independent external mathematical verification remains pending.
+
+## Singularity Machines
+
+Maximum Discovery, Minimum Obscurity.

@@ -1,0 +1,40 @@
+PASS: 1536 exhaustive bounded regression checks
+cached 0.077359 16711680
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.079907 16777216
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.07971 16711680
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076644 16711680
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076067 16498688
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.079884 16875520
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.080582 16777216
+PASS: 1536 exhaustive bounded regression checks
+cached 0.077001 16777216
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076787 16711680
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.08038 16711680
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.080471 16842752
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076667 16498688
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076485 17022976
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.080261 16777216
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.080053 16498688
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076934 16777216
+PASS: 1536 exhaustive bounded regression checks
+cached 0.077262 16777216
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.080928 16777216
+PASS: 1536 exhaustive bounded regression checks
+uncached 0.081396 16498688
+PASS: 1536 exhaustive bounded regression checks
+cached 0.076321 16498688

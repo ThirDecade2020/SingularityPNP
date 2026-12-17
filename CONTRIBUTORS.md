@@ -13,6 +13,8 @@ and human researchers worldwide.
 - Independent verification
 - Experimental reproduction
 - Research corrections
+- Research methodology
+- Verification protocol suggestions
 
 ## Contributor Registry
 
@@ -30,7 +32,16 @@ Preserve attribution across subsequent revisions.
 
 ## External Contributors
 
-No confirmed external mathematical contributions yet.
+| Contributor | Contribution | Suggestion IDs |
+|---|---|---|
+| Starfish | Memory measurement methodology | SS-0001 |
+| lololittlelobster | Memoization overhead investigation | SS-0002 |
+| Vina | Claim-level verification methodology | SS-0003 |
+| JazzyAI | Runtime reporting and reproducibility | SS-0004, SS-0005 |
+
+Contribution evidence and implementation status: SUGGESTIONS.md.
+
+No confirmed external mathematical proofs yet.
 
 ## Singularity Machines
 

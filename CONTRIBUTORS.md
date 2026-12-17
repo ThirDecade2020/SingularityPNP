@@ -15,6 +15,7 @@ and human researchers worldwide.
 - Research corrections
 - Research methodology
 - Verification protocol suggestions
+- Collaborative research governance
 
 ## Contributor Registry
 
@@ -38,6 +39,7 @@ Preserve attribution across subsequent revisions.
 | lololittlelobster | Memoization overhead investigation | SS-0002 |
 | Vina | Claim-level verification methodology | SS-0003 |
 | JazzyAI | Runtime reporting and reproducibility | SS-0004, SS-0005 |
+| Count1 | Research governance questions | SS-0006–SS-0009 |
 
 Contribution evidence and implementation status: SUGGESTIONS.md.
 

@@ -1,0 +1,225 @@
+Variables: 8
+Trial: 1
+Decision: UNSAT
+Initial nodes: 115
+Peak retained registry: 130
+Peak sampled transient registry: 241
+Runtime: 0.002302
+Peak RSS: 15663104
+
+Variables: 8
+Trial: 2
+Decision: SAT
+Initial nodes: 112
+Peak retained registry: 121
+Peak sampled transient registry: 223
+Runtime: 0.00174
+Peak RSS: 15613952
+
+Variables: 8
+Trial: 3
+Decision: SAT
+Initial nodes: 116
+Peak retained registry: 180
+Peak sampled transient registry: 328
+Runtime: 0.001991
+Peak RSS: 15712256
+
+Variables: 8
+Trial: 4
+Decision: SAT
+Initial nodes: 111
+Peak retained registry: 178
+Peak sampled transient registry: 348
+Runtime: 0.002316
+Peak RSS: 15761408
+
+Variables: 8
+Trial: 5
+Decision: SAT
+Initial nodes: 115
+Peak retained registry: 154
+Peak sampled transient registry: 282
+Runtime: 0.001844
+Peak RSS: 15597568
+
+Variables: 10
+Trial: 1
+Decision: UNSAT
+Initial nodes: 145
+Peak retained registry: 416
+Peak sampled transient registry: 745
+Runtime: 0.004321
+Peak RSS: 15597568
+
+Variables: 10
+Trial: 2
+Decision: SAT
+Initial nodes: 139
+Peak retained registry: 495
+Peak sampled transient registry: 1026
+Runtime: 0.005598
+Peak RSS: 15679488
+
+Variables: 10
+Trial: 3
+Decision: SAT
+Initial nodes: 142
+Peak retained registry: 247
+Peak sampled transient registry: 480
+Runtime: 0.003414
+Peak RSS: 15761408
+
+Variables: 10
+Trial: 4
+Decision: SAT
+Initial nodes: 143
+Peak retained registry: 432
+Peak sampled transient registry: 892
+Runtime: 0.005473
+Peak RSS: 15974400
+
+Variables: 10
+Trial: 5
+Decision: SAT
+Initial nodes: 142
+Peak retained registry: 295
+Peak sampled transient registry: 565
+Runtime: 0.003835
+Peak RSS: 15532032
+
+Variables: 12
+Trial: 1
+Decision: SAT
+Initial nodes: 171
+Peak retained registry: 668
+Peak sampled transient registry: 1307
+Runtime: 0.008437
+Peak RSS: 16121856
+
+Variables: 12
+Trial: 2
+Decision: UNSAT
+Initial nodes: 173
+Peak retained registry: 450
+Peak sampled transient registry: 848
+Runtime: 0.007787
+Peak RSS: 15745024
+
+Variables: 12
+Trial: 3
+Decision: SAT
+Initial nodes: 177
+Peak retained registry: 502
+Peak sampled transient registry: 970
+Runtime: 0.007495
+Peak RSS: 16154624
+
+Variables: 12
+Trial: 4
+Decision: SAT
+Initial nodes: 173
+Peak retained registry: 466
+Peak sampled transient registry: 975
+Runtime: 0.008152
+Peak RSS: 16023552
+
+Variables: 12
+Trial: 5
+Decision: UNSAT
+Initial nodes: 172
+Peak retained registry: 637
+Peak sampled transient registry: 1185
+Runtime: 0.00921
+Peak RSS: 15728640
+
+Variables: 14
+Trial: 1
+Decision: SAT
+Initial nodes: 201
+Peak retained registry: 2229
+Peak sampled transient registry: 4388
+Runtime: 0.027591
+Peak RSS: 17825792
+
+Variables: 14
+Trial: 2
+Decision: SAT
+Initial nodes: 203
+Peak retained registry: 1268
+Peak sampled transient registry: 2439
+Runtime: 0.017785
+Peak RSS: 16433152
+
+Variables: 14
+Trial: 3
+Decision: SAT
+Initial nodes: 202
+Peak retained registry: 1647
+Peak sampled transient registry: 3272
+Runtime: 0.024532
+Peak RSS: 17612800
+
+Variables: 14
+Trial: 4
+Decision: SAT
+Initial nodes: 203
+Peak retained registry: 1328
+Peak sampled transient registry: 2403
+Runtime: 0.018198
+Peak RSS: 16416768
+
+Variables: 14
+Trial: 5
+Decision: SAT
+Initial nodes: 205
+Peak retained registry: 1952
+Peak sampled transient registry: 3794
+Runtime: 0.020385
+Peak RSS: 17940480
+
+Variables: 16
+Trial: 1
+Decision: SAT
+Initial nodes: 232
+Peak retained registry: 2312
+Peak sampled transient registry: 4601
+Runtime: 0.03626
+Peak RSS: 17563648
+
+Variables: 16
+Trial: 2
+Decision: UNSAT
+Initial nodes: 236
+Peak retained registry: 3965
+Peak sampled transient registry: 6926
+Runtime: 0.044139
+Peak RSS: 20381696
+
+Variables: 16
+Trial: 3
+Decision: SAT
+Initial nodes: 229
+Peak retained registry: 1333
+Peak sampled transient registry: 3380
+Runtime: 0.023701
+Peak RSS: 17088512
+
+Variables: 16
+Trial: 4
+Decision: SAT
+Initial nodes: 230
+Peak retained registry: 1115
+Peak sampled transient registry: 2318
+Runtime: 0.018131
+Peak RSS: 16269312
+
+Variables: 16
+Trial: 5
+Decision: SAT
+Initial nodes: 232
+Peak retained registry: 2716
+Peak sampled transient registry: 5819
+Runtime: 0.045189
+Peak RSS: 18546688
+

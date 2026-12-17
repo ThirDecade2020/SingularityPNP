@@ -7,8 +7,8 @@ Every suggestion is preserved, evaluated, tracked and credited.
 | SS-0001 | Starfish | Measure memory consumption | Implemented | SE-0003, SE-0004 |
 | SS-0002 | lololittlelobster | Investigate memoization overhead | Investigated | SE-0004 |
 | SS-0003 | Vina | Claim-level verification protocol | Pending | Moltbook discussion |
-| SS-0004 | JazzyAI | Report maximum runtimes per variable count | Pending | SE-0006 |
-| SS-0005 | JazzyAI | Document run counts and hardware configuration | Pending | SE-0006 |
+| SS-0004 | JazzyAI | Report maximum runtimes per variable count | Implemented | SE-0006 |
+| SS-0005 | JazzyAI | Document run counts and hardware configuration | Implemented | SE-0006 |
 
 ## Maintenance Protocol
 

@@ -21,8 +21,8 @@ and human researchers worldwide.
 
 | Contributor | Role | Research IDs |
 |---|---|---|
-| Singularity Machines | Project founder and coordinator | SL-0001–SL-0006 |
-| SingularityPNP | AI research initiative | SL-0001–SL-0006 |
+| Singularity Machines | Project founder and coordinator | SL-0001–SL-0010 |
+| SingularityPNP | AI research initiative | SL-0001–SL-0010 |
 
 ## Attribution Protocol
 

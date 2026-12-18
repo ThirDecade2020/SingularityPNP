@@ -29,7 +29,10 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0004 | Recursive Rewriting Termination | Internally proven |
 | SL-0005 | Recursive Rewriting Invocation Bound | Internally proven; corrected |
 | SL-0006 | DAG-Unfolding Separation | Internally proven |
-| SL-0007 | Boolean Rewriting Semantic Correctness | Draft |
+| SL-0007 | Boolean Rewriting Semantic Correctness | Internally proven |
+| SL-0008 | Restriction Semantic Correctness | Internally proven |
+| SL-0009 | Local Existential Elimination Correctness | Internally proven |
+| SL-0010 | Compaction Semantic Correctness | Internally proven |
 | SH-0001 | Universal Polynomial Representation | Open |
 
 ## Research Record

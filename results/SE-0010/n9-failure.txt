@@ -1,0 +1,1505 @@
+Traceback (most recent call last):
+  File "/Users/singularitymachines/SingularityPNP/tests/SE-0010.py", line 47, in <module>
+    root = dag.eliminate_local(root, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 98, in eliminate_local
+    if not depends(node, x):
+           ^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in depends
+    return any(depends(a, x) for a in args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 95, in <genexpr>
+    return any(depends(a, x) for a in args)
+               ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 87, in depends
+    op, *args = nodes[node]
+    ^^^^^^^^^
+RecursionError: maximum recursion depth exceeded while calling a Python object

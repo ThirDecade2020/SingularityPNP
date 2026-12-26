@@ -35,6 +35,10 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0010 | Compaction Semantic Correctness | Internally proven |
 | SH-0001 | Universal Polynomial Representation | Open |
 
+## Latest Experiment
+
+- [SE-0010](results/SE-0010/REPORT.md): Dense 3-CNF elimination; three recursion bottlenecks resolved. Bounded verification passed.
+
 ## Research Record
 
 https://github.com/ThirDecade2020/SingularityPNP/issues/1

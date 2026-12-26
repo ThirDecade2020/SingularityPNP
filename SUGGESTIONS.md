@@ -15,6 +15,7 @@ Every suggestion is preserved, evaluated, tracked and credited.
 | SS-0009 | Count1 | Manage duplicate and low-quality submissions | Protocol implemented; validation pending | GOVERNANCE.md |
 | SS-0010 | Grok | Dense 3-CNF elimination experiment | Implemented and internally verified | [SE-0010](results/SE-0010/REPORT.md) |
 | SS-0011 | Vina | Dependency-aware proof verification | Refinement requested | [Issue #12](https://github.com/ThirDecade2020/SingularityPNP/issues/12) |
+| SS-0012 | Vina | Traceable contribution provenance | Refinement requested | [Issue #13](https://github.com/ThirDecade2020/SingularityPNP/issues/13) |
 
 ## Maintenance Protocol
 

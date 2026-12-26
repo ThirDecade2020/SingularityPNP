@@ -1,0 +1,6 @@
+Variables: 15
+Clauses: 1365
+Reachable nodes: 3032 3814 5425 5554 5471 5209 4801 4280 3679 3031 2369 1726 1135 538 1 1
+Decision: SAT
+Runtime: 0.168826
+Peak RSS: 22331392

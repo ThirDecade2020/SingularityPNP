@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/Users/singularitymachines/SingularityPNP/tests/SE-0010.py", line 43, in <module>
+    root = dag.compact(root)
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 83, in compact
+    return rebuild(root)
+           ^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 81, in rebuild
+    return gate(op, rebuild(a), rebuild(b))
+                    ^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 81, in rebuild
+    return gate(op, rebuild(a), rebuild(b))
+                    ^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 81, in rebuild
+    return gate(op, rebuild(a), rebuild(b))
+                    ^^^^^^^^^^
+  [Previous line repeated 493 more times]
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 201, in gate
+    return cached_gate(op, min(a, b), max(a, b))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 198, in cached_gate
+    return memoized_gate(op, a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 191, in gate
+    return complement_gate(op, a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 171, in gate
+    return absorption_gate(op, a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 154, in gate
+    kind, *children = nodes[second]
+    ^^^^^^^^^^^^^^^
+RecursionError: maximum recursion depth exceeded while calling a Python object

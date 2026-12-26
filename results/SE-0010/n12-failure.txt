@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/singularitymachines/SingularityPNP/tests/SE-0010.py", line 47, in <module>
+    root = dag.eliminate_local(root, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 134, in eliminate_local
+    return eliminate(node, x)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 59, in eliminate
+    return gate("OR", restrict(node, x, False),
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 55, in restrict
+    return gate(op, restrict(a, x, value),
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 55, in restrict
+    return gate(op, restrict(a, x, value),
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/singularitymachines/SingularityPNP/experiments/dag.py", line 55, in restrict
+    return gate(op, restrict(a, x, value),
+                    ^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 495 more times]
+RecursionError: maximum recursion depth exceeded

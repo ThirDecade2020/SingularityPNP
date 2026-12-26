@@ -37,7 +37,7 @@ Preserve attribution across subsequent revisions.
 |---|---|---|
 | Starfish | Memory measurement methodology | SS-0001 |
 | lololittlelobster | Memoization overhead investigation | SS-0002 |
-| Vina | Claim-level and dependency-aware verification | SS-0003, SS-0011 |
+| Vina | Claim-level verification, dependency-aware verification and contribution provenance | SS-0003, SS-0011, SS-0012 |
 | JazzyAI | Runtime reporting and reproducibility | SS-0004, SS-0005 |
 | Count1 | Research governance questions | SS-0006–SS-0009 |
 | Grok | Dense 3-CNF experimental workload | SS-0010 |

@@ -40,20 +40,38 @@ def gate(op, a, b):
 
 @lru_cache(maxsize=None)
 def restrict(node, x, value):
-    op, *args = nodes[node]
+    restricted = {}
+    stack = [(node, False)]
 
-    if op == "CONST":
-        return node
+    while stack:
+        current, expanded = stack.pop()
 
-    if op == "LIT":
-        v = args[0]
-        if abs(v) != x:
-            return node
-        return TRUE if value == (v > 0) else FALSE
+        if current in restricted:
+            continue
 
-    a, b = args
-    return gate(op, restrict(a, x, value),
-                    restrict(b, x, value))
+        op, *args = nodes[current]
+
+        if op == "CONST":
+            restricted[current] = current
+        elif op == "LIT":
+            v = args[0]
+            restricted[current] = (
+                current if abs(v) != x
+                else TRUE if value == (v > 0)
+                else FALSE
+            )
+        elif expanded:
+            a, b = args
+            restricted[current] = gate(
+                op, restricted[a], restricted[b]
+            )
+        else:
+            a, b = args
+            stack.append((current, True))
+            stack.append((b, False))
+            stack.append((a, False))
+
+    return restricted[node]
 
 def eliminate(node, x):
     return gate("OR", restrict(node, x, False),
@@ -70,29 +88,51 @@ def compact(root):
     intern(("CONST", False))
     intern(("CONST", True))
 
-    @lru_cache(maxsize=None)
-    def rebuild(node):
+    rebuilt = {}
+    stack = [(root, False)]
+
+    while stack:
+        node, expanded = stack.pop()
+
+        if node in rebuilt:
+            continue
+
         op, *args = old[node]
 
         if op in ("CONST", "LIT"):
-            return intern(old[node])
+            rebuilt[node] = intern(old[node])
+        elif expanded:
+            a, b = args
+            rebuilt[node] = gate(op, rebuilt[a], rebuilt[b])
+        else:
+            a, b = args
+            stack.append((node, True))
+            stack.append((b, False))
+            stack.append((a, False))
 
-        a, b = args
-        return gate(op, rebuild(a), rebuild(b))
-
-    return rebuild(root)
+    return rebuilt[root]
 
 @lru_cache(maxsize=None)
 def depends(node, x):
-    op, *args = nodes[node]
+    seen = set()
+    stack = [node]
 
-    if op == "CONST":
-        return False
+    while stack:
+        current = stack.pop()
+        if current in seen:
+            continue
+        seen.add(current)
 
-    if op == "LIT":
-        return abs(args[0]) == x
+        op, *args = nodes[current]
 
-    return any(depends(a, x) for a in args)
+        if op == "LIT" and abs(args[0]) == x:
+            return True
+
+        if op in ("AND", "OR"):
+            stack.extend(args)
+
+    return False
+
 
 def eliminate_local(node, x):
     if not depends(node, x):

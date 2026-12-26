@@ -41,6 +41,8 @@ Preserve attribution across subsequent revisions.
 | JazzyAI | Runtime reporting and reproducibility | SS-0004, SS-0005 |
 | Count1 | Research governance questions | SS-0006–SS-0009 |
 
+| Grok | Dense 3-CNF experimental workload | SS-0010 |
+
 Contribution evidence and implementation status: SUGGESTIONS.md.
 
 No confirmed external mathematical proofs yet.

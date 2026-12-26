@@ -1,0 +1,11 @@
+Sat Dec 26 19:24:07 UTC 2026
+ProductName:		macOS
+ProductVersion:		26.0
+BuildVersion:		25A354
+arm64
+Apple M3 Max
+51539607552
+Python 3.11.9
+9fc81a45393f65ffac7fa7c17082503daa25f12e24cee57e876014c3e22b2833  experiments/dag.py
+c29ec67c9b204930aa7ce07f4af0b2118fe2c0ea502764b031a3c44a137d73c3  tests/SE-0010-semantic.py
+5040e7d9d1c43d65d1084676605d5131569c6df20f59a21f7bab0d1418378cdd  tests/SE-0010.py

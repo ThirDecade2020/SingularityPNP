@@ -1,0 +1,12 @@
+PASS: n=6, 7 semantic stages
+PASS: n=7, 8 semantic stages
+PASS: n=8, 9 semantic stages
+PASS: n=9, 10 semantic stages
+PASS: n=10, 11 semantic stages
+PASS: n=11, 12 semantic stages
+PASS: n=12, 13 semantic stages
+PASS: n=13, 14 semantic stages
+PASS: n=14, 15 semantic stages
+PASS: n=15, 16 semantic stages
+PASS: 115 semantic stages
+PASS: 130934 assignment comparisons

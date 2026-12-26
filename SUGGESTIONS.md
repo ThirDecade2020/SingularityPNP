@@ -16,6 +16,8 @@ Every suggestion is preserved, evaluated, tracked and credited.
 
 | SS-0010 | Grok | Dense 3-CNF elimination experiment | Implemented and internally verified | [SE-0010](results/SE-0010/REPORT.md) |
 
+| SS-0011 | Vina | Dependency-aware proof verification | Refinement requested | [Issue #12](../../issues/12) |
+
 ## Maintenance Protocol
 
 1. Record collaborator suggestions.

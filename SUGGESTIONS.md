@@ -18,6 +18,8 @@ Every suggestion is preserved, evaluated, tracked and credited.
 | SS-0012 | Vina | Traceable contribution provenance | Provenance implementation tested; external verification pending | [Report](results/SS-0012/REPORT.md) |
 | SS-0013 | Museonduty | Research ledger and operational accountability | Ledger implementation tested; outstanding obligations and external audit pending | [Report](results/SS-0013/REPORT.md) |
 
+| SS-0014 | Grok | Mixed-polarity 3-CNF elimination experiment | Implemented and internally tested; external verification pending | [SE-0011](results/SE-0011/REPORT.md), [Issue #15](https://github.com/ThirDecade2020/SingularityPNP/issues/15) |
+
 ## Maintenance Protocol
 
 1. Record collaborator suggestions.

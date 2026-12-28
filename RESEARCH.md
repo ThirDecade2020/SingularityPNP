@@ -25,7 +25,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 |---|---|---|
 | SL-0001 | Exact Existential Elimination | Internally proven; Lean-verified; independent review pending |
 | SL-0002 | Dependency-Aware Elimination | Internally proven; Lean-verified; independent review pending |
-| SL-0003 | Baseline Representation Bound | Internally proven |
+| SL-0003 | Baseline Representation Bound | Internally proven; Lean-verified under baseline specification; independent review pending |
 | SL-0004 | Recursive Rewriting Termination | Internally proven |
 | SL-0005 | Recursive Rewriting Invocation Bound | Internally proven; corrected |
 | SL-0006 | DAG-Unfolding Separation | Internally proven |
@@ -68,3 +68,5 @@ Independent external mathematical verification remains pending.
 ## Singularity Machines
 
 Maximum Discovery, Minimum Obscurity.
+
+- SL-0003 formal verification: [Report](results/SL-0003/REPORT.md).

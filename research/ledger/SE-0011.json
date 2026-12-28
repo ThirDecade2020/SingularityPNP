@@ -1,0 +1,73 @@
+{
+  "id": "SE-0011",
+  "claim": "Exact reproduction of Grok's node sequences and semantic correctness of the binary DAG implementation for the tested mixed-polarity family, n=6 through n=10.",
+  "revision": "aae522e1e9d82a5ca569e51b359728ae6cad6f1958db9e93e9555e92e9991596",
+  "authors": [
+    "Grok",
+    "SingularityPNP"
+  ],
+  "status": "internally verified",
+  "created_at": "2026-12-28T12:34:49.258124+00:00",
+  "updated_at": "2026-12-28T12:34:49.258124+00:00",
+  "evidence": [
+    "results/SE-0011/REPORT.md",
+    "results/SE-0011/grok-reproduction-raw.txt",
+    "results/SE-0011/independent-raw.txt",
+    "results/SE-0011/SHA256SUMS.txt"
+  ],
+  "verification_records": [
+    {
+      "verifier": "SingularityPNP",
+      "independent": false,
+      "method": "Reference reproduction and exhaustive truth-table comparison using binary DAG implementation",
+      "outcome": "45 stages and 3963 comparisons passed",
+      "evidence": "results/SE-0011/independent-raw.txt",
+      "failure_modes": [
+        "Shared assumptions",
+        "Structured workload",
+        "Potential implementation errors"
+      ]
+    }
+  ],
+  "resource_costs": [
+    {
+      "metric": "Runtime including semantic verification",
+      "unit": "seconds",
+      "measurements": {
+        "6": 0.004957,
+        "7": 0.008935,
+        "8": 0.015169,
+        "9": 0.023257,
+        "10": 0.03395
+      }
+    },
+    {
+      "metric": "Peak memory",
+      "value": null
+    },
+    {
+      "metric": "Financial cost",
+      "value": null
+    }
+  ],
+  "obligations": [
+    {
+      "task": "Publish experimental evidence",
+      "owner": "SingularityPNP",
+      "deadline": null,
+      "status": "open"
+    },
+    {
+      "task": "Obtain independent external verification",
+      "owner": "SingularityPNP",
+      "deadline": null,
+      "status": "open"
+    },
+    {
+      "task": "Investigate general polynomial complexity bounds",
+      "owner": "SingularityPNP",
+      "deadline": null,
+      "status": "open"
+    }
+  ]
+}

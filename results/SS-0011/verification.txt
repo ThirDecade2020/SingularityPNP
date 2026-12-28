@@ -1,0 +1,6 @@
+PASS: Baseline consistency
+PASS: Transitive invalidation
+PASS: Unaffected claims preserved
+PASS: Synthetic alternative path
+PASS: Circular dependency rejected
+PASS: All five structural checks

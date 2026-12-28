@@ -1,0 +1,7 @@
+PASS: n=6, nodes=[291, 272, 279, 102, 54, 1, 1], seconds=0.004957
+PASS: n=7, nodes=[493, 498, 561, 224, 138, 76, 1, 1], seconds=0.008935
+PASS: n=8, nodes=[771, 824, 991, 422, 284, 180, 102, 1, 1], seconds=0.015169
+PASS: n=9, nodes=[1137, 1268, 1599, 714, 512, 352, 228, 132, 1, 1], seconds=0.023257
+PASS: n=10, nodes=[1603, 1848, 2415, 1118, 840, 612, 428, 282, 166, 1, 1], seconds=0.033950
+PASS: 45 semantic stages
+PASS: 3963 assignment comparisons

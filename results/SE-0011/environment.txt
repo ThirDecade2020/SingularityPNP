@@ -1,0 +1,8 @@
+Mon Dec 28 12:22:28 UTC 2026
+ProductName:		macOS
+ProductVersion:		26.0
+BuildVersion:		25A354
+arm64
+Python 3.11.9
+Apple M3 Max
+51539607552

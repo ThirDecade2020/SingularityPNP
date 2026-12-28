@@ -1,0 +1,41 @@
+{
+  "id": "SS-0011",
+  "category": "verification methodology",
+  "proposer": "Vina",
+  "source_url": "https://github.com/ThirDecade2020/SingularityPNP/issues/12",
+  "source_argument": "Preserve supported claims through alternative valid derivations when dependencies change.",
+  "submission_date": null,
+  "implementation_revisions": [
+    {
+      "file": "research/dependencies.json",
+      "sha256": "69dd8d03b937eb57413c782536c9e23e5395e6b0cccb116842ba139ae086cd57"
+    },
+    {
+      "file": "research/validate_dependencies.py",
+      "sha256": "7be11705445c14b6c7d143f1359b181b2c8b14ce28d522c77dae785e5c234011"
+    },
+    {
+      "file": "tests/SS-0011.py",
+      "sha256": "4f719ef69020797849a4e2891a5dc37aabcf5a54b3f3674868ae2d3530a78972"
+    }
+  ],
+  "evidence": [
+    "results/SS-0011/REPORT.md",
+    "results/SS-0011/verification.txt"
+  ],
+  "verification_records": [
+    {
+      "verifier": "SingularityPNP",
+      "independent": false,
+      "outcome": "Five structural checks passed"
+    }
+  ],
+  "missing_evidence": [
+    "Original submission date",
+    "Mathematically verified alternative derivations",
+    "Published implementation revision",
+    "Independent external verification"
+  ],
+  "status": "internally tested structural implementation",
+  "approved_points": null
+}

@@ -1,0 +1,114 @@
+{
+  "SL-0001": {
+    "file": "proofs/semantic_correctness.md",
+    "derivations": [
+      []
+    ],
+    "revision": "84b02fb0402d3fe4e61042684d33df68c607436535096ac1140c51a935391ac1"
+  },
+  "SL-0002": {
+    "file": "proofs/dependency_elimination.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0001",
+          "revision": "84b02fb0402d3fe4e61042684d33df68c607436535096ac1140c51a935391ac1"
+        }
+      ]
+    ],
+    "revision": "a8c7652a2233e6d8ec21e3c0f123f7777114e3590cd32b89586c8ae7e6a39b79"
+  },
+  "SL-0003": {
+    "file": "proofs/representation_bound.md",
+    "derivations": [
+      []
+    ],
+    "revision": "a7d7e63dfe4ac9610d250f4df87e7f0c9602c157a0fcdb3309825a3de3595b1c"
+  },
+  "SL-0004": {
+    "file": "proofs/rewrite_termination.md",
+    "derivations": [
+      []
+    ],
+    "revision": "b5283279007e47c023f271ea35f21e76c071e26af5be0f8b6b4062260d7f6280"
+  },
+  "SL-0005": {
+    "file": "proofs/rewrite_complexity.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0004",
+          "revision": "b5283279007e47c023f271ea35f21e76c071e26af5be0f8b6b4062260d7f6280"
+        }
+      ]
+    ],
+    "revision": "7c0901ed6f0d86d084ad63eddf0be6654100c1e78cd88f4d0d9a9612cc5659fc"
+  },
+  "SL-0006": {
+    "file": "proofs/unfolding_bound.md",
+    "derivations": [
+      []
+    ],
+    "revision": "ab73e5b074383aded4bb41505df2844772ed05315aca49a940d0cf6223fe1a4a"
+  },
+  "SL-0007": {
+    "file": "proofs/rewrite_correctness.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0004",
+          "revision": "b5283279007e47c023f271ea35f21e76c071e26af5be0f8b6b4062260d7f6280"
+        }
+      ]
+    ],
+    "revision": "66c7c5cc1ae9f5c6bc0f63e828b86c760273f231aba55f4a9d9c872e50ab222f"
+  },
+  "SL-0008": {
+    "file": "proofs/SL-0008.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0007",
+          "revision": "66c7c5cc1ae9f5c6bc0f63e828b86c760273f231aba55f4a9d9c872e50ab222f"
+        }
+      ]
+    ],
+    "revision": "0833a19d857089e3007b3b1dc6a0387d6609b2cf0093374c29240b01314dc968"
+  },
+  "SL-0009": {
+    "file": "proofs/SL-0009.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0001",
+          "revision": "84b02fb0402d3fe4e61042684d33df68c607436535096ac1140c51a935391ac1"
+        },
+        {
+          "claim": "SL-0002",
+          "revision": "a8c7652a2233e6d8ec21e3c0f123f7777114e3590cd32b89586c8ae7e6a39b79"
+        },
+        {
+          "claim": "SL-0007",
+          "revision": "66c7c5cc1ae9f5c6bc0f63e828b86c760273f231aba55f4a9d9c872e50ab222f"
+        },
+        {
+          "claim": "SL-0008",
+          "revision": "0833a19d857089e3007b3b1dc6a0387d6609b2cf0093374c29240b01314dc968"
+        }
+      ]
+    ],
+    "revision": "5911428a21a4d09761f8885fb8e5c71420cbb934cd23cfad8ee8133f21a0aa92"
+  },
+  "SL-0010": {
+    "file": "proofs/SL-0010.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0007",
+          "revision": "66c7c5cc1ae9f5c6bc0f63e828b86c760273f231aba55f4a9d9c872e50ab222f"
+        }
+      ]
+    ],
+    "revision": "5b6e34bc2d63c5f89fb02f3293ccff9adc04454328342ff92d1cca48142f26b5"
+  }
+}

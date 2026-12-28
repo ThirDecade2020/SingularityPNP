@@ -1,0 +1,6 @@
+PASS: Valid provenance
+PASS: Missing attribution rejected
+PASS: Corrupted revision rejected
+PASS: Missing evidence rejected
+PASS: Proposer self-verification rejected
+PASS: All five provenance checks

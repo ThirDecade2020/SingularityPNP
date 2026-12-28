@@ -32,7 +32,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0007 | Boolean Rewriting Semantic Correctness | Internally proven; Lean-verified under abstract expression and registry model; independent review pending |
 | SL-0008 | Restriction Semantic Correctness | Internally proven; Lean-verified under abstract expression and registry model; independent review pending |
 | SL-0009 | Local Existential Elimination Correctness | Internally proven; Lean-verified under abstract expression model with executable correctness and termination; independent review pending |
-| SL-0010 | Compaction Semantic Correctness | Internally proven |
+| SL-0010 | Compaction Semantic Correctness | Internally proven; Lean-verified under abstract expression and registry model; final theorem axiom-free; independent review pending |
 | SH-0001 | Universal Polynomial Representation | Open |
 
 ## Formal Verification
@@ -82,3 +82,5 @@ Maximum Discovery, Minimum Obscurity.
 - [SL-0008 Lean verification report](results/SL-0008/REPORT.md)
 
 - [SL-0009 Lean verification report](results/SL-0009/REPORT.md)
+
+- [SL-0010 Lean verification report](results/SL-0010/REPORT.md)

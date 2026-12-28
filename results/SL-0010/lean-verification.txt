@@ -1,0 +1,83 @@
+$ /Users/singularitymachines/.elan/bin/lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ /Users/singularitymachines/.elan/bin/lean -o formal/SL0004.olean formal/SL0004.lean
+'unfoldedSize_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'factorization_inner_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'factorization_outer_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constant_folding_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'left_operand_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'right_operand_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'conjunction_size_bound' does not depend on any axioms
+'disjunction_size_bound' does not depend on any axioms
+'factorization_output_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'factorization_recursive_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0004_termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rewrite_evaluation_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rewrite_evaluation_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0004' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ /Users/singularitymachines/.elan/bin/lean -o formal/SL0007.olean formal/SL0007.lean
+'SL0007.and_false' does not depend on any axioms
+'SL0007.and_true' does not depend on any axioms
+'SL0007.or_true' does not depend on any axioms
+'SL0007.or_false' does not depend on any axioms
+'SL0007.and_idempotent' does not depend on any axioms
+'SL0007.or_idempotent' does not depend on any axioms
+'SL0007.and_absorption' does not depend on any axioms
+'SL0007.or_absorption' does not depend on any axioms
+'SL0007.and_complement' does not depend on any axioms
+'SL0007.or_complement' does not depend on any axioms
+'SL0007.and_commutative' does not depend on any axioms
+'SL0007.or_commutative' does not depend on any axioms
+'SL0007.and_factorization' does not depend on any axioms
+'SL0007.or_factorization' does not depend on any axioms
+'SL0007.gate_semantics' does not depend on any axioms
+'SL0007.equivalent_refl' does not depend on any axioms
+'SL0007.equivalent_symm' does not depend on any axioms
+'SL0007.equivalent_trans' does not depend on any axioms
+'SL0007.gate_congruence' does not depend on any axioms
+'SL0007.interning_semantics' does not depend on any axioms
+'SL0007.registry_append_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0007.registry_append_denotes' depends on axioms: [propext]
+'SL0007.local_rewrite_correct' does not depend on any axioms
+'SL0007.recursive_rewrite_correct' does not depend on any axioms
+'SL0007.empty_cache_valid' depends on axioms: [propext]
+'SL0007.cache_insert_valid' depends on axioms: [propext]
+'SL0007.cache_entry_from_evaluation' does not depend on any axioms
+'SL0007.cache_lookup_correct' does not depend on any axioms
+'SL0007.cache_append_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0007.cache_reset_valid' depends on axioms: [propext]
+'SL0007.registered_gate_correct' does not depend on any axioms
+'SL0007.SL0007' does not depend on any axioms
+
+$ /Users/singularitymachines/.elan/bin/lean formal/SL0010.lean
+'SL0010.compaction_constant_correct' does not depend on any axioms
+'SL0010.compaction_literal_correct' does not depend on any axioms
+'SL0010.compaction_evaluation_correct' does not depend on any axioms
+'SL0010.initial_registry_size' does not depend on any axioms
+'SL0010.constant_identifiers_distinct' does not depend on any axioms
+'SL0010.false_identifier_correct' does not depend on any axioms
+'SL0010.true_identifier_correct' does not depend on any axioms
+'SL0010.reset_cache_valid' depends on axioms: [propext]
+'SL0010.constant_identifiers_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0010.empty_compaction_map_valid' depends on axioms: [propext]
+'SL0010.compaction_entry_from_evaluation' does not depend on any axioms
+'SL0010.compaction_entry_semantics' does not depend on any axioms
+'SL0010.compaction_map_insert_valid' depends on axioms: [propext]
+'SL0010.compaction_map_lookup_correct' does not depend on any axioms
+'SL0010.compaction_map_append_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0010.compaction_memoized_semantics' does not depend on any axioms
+'SL0010.compaction_cache_append_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0010.rebuildExpr' does not depend on any axioms
+'SL0010.rebuild_expression_evaluation' does not depend on any axioms
+'SL0010.rebuild_expression_correct' does not depend on any axioms
+'SL0010.compaction_evaluation_total' does not depend on any axioms
+'SL0010.registered_compaction_correct' does not depend on any axioms
+'SL0010.SL0010' does not depend on any axioms
+
+VERIFICATION: 22/22 THEOREMS PASSED
+
+EXECUTABLE DEFINITION: 1/1 ACCEPTED
+
+FINAL THEOREM: AXIOM-FREE

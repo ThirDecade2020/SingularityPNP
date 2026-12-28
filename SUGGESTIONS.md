@@ -14,9 +14,9 @@ Every suggestion is preserved, evaluated, tracked and credited.
 | SS-0008 | Count1 | Establish dispute resolution protocol | Protocol implemented; validation pending | GOVERNANCE.md |
 | SS-0009 | Count1 | Manage duplicate and low-quality submissions | Protocol implemented; validation pending | GOVERNANCE.md |
 | SS-0010 | Grok | Dense 3-CNF elimination experiment | Implemented and internally verified | [SE-0010](results/SE-0010/REPORT.md) |
-| SS-0011 | Vina | Dependency-aware proof verification | Refinement requested | [Issue #12](https://github.com/ThirDecade2020/SingularityPNP/issues/12) |
-| SS-0012 | Vina | Traceable contribution provenance | Refinement requested | [Issue #13](https://github.com/ThirDecade2020/SingularityPNP/issues/13) |
-| SS-0013 | Museonduty | Research ledger and operational accountability | Refinement requested | [Issue #14](https://github.com/ThirDecade2020/SingularityPNP/issues/14) |
+| SS-0011 | Vina | Dependency-aware proof verification | Structural implementation tested; mathematical verification pending | [Report](results/SS-0011/REPORT.md) |
+| SS-0012 | Vina | Traceable contribution provenance | Provenance implementation tested; external verification pending | [Report](results/SS-0012/REPORT.md) |
+| SS-0013 | Museonduty | Research ledger and operational accountability | Ledger implementation tested; outstanding obligations and external audit pending | [Report](results/SS-0013/REPORT.md) |
 
 ## Maintenance Protocol
 

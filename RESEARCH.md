@@ -23,7 +23,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 
 | Identifier | Title | Status |
 |---|---|---|
-| SL-0001 | Exact Existential Elimination | Internally proven |
+| SL-0001 | Exact Existential Elimination | Internally proven; Lean-verified; independent review pending |
 | SL-0002 | Dependency-Aware Elimination | Internally proven |
 | SL-0003 | Baseline Representation Bound | Internally proven |
 | SL-0004 | Recursive Rewriting Termination | Internally proven |
@@ -35,9 +35,14 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0010 | Compaction Semantic Correctness | Internally proven |
 | SH-0001 | Universal Polynomial Representation | Open |
 
-## Latest Experiment
+## Formal Verification
+
+- [SL-0001](results/SL-0001/REPORT.md): Lean 4.37.1 verified single-variable and repeated existential elimination without additional axioms. Independent review, implementation correctness and polynomial complexity bounds remain outstanding.
+
+## Latest Experiments
 
 - [SE-0010](results/SE-0010/REPORT.md): Dense 3-CNF elimination; three recursion bottlenecks resolved. Bounded verification passed.
+- [SE-0011](results/SE-0011/REPORT.md): Mixed-polarity 3-CNF elimination; 45 semantic stages and 3,963 assignment comparisons passed. General polynomial bounds remain unresolved.
 
 ## Research Record
 

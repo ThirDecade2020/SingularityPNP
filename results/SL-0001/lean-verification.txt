@@ -1,0 +1,7 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+'implication_identity' does not depend on any axioms
+'SL0001' does not depend on any axioms
+'SL0001_repeated' does not depend on any axioms
+lean-toolchain: OK
+formal/SmokeTest.lean: OK
+formal/SL0001.lean: OK

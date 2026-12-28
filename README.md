@@ -81,18 +81,37 @@ All ten existing lemmas now have published Lean formalizations within explicitly
 
 ### Research Pipeline
 
-```mermaid
-flowchart TD
-    A["Mathematical Discovery"] --> B["Theoretical Proof"]
-    B --> C["Computational Experiment"]
-    C --> D["Singularity Lean"]
-    D --> E["Reproducible Evidence"]
-    E --> F["Research Publication"]
-    F --> G["Independent Verification"]
-    G --> A
-    style D fill:#B99BFF,stroke:#39E675,color:#000
-    style E fill:#39E675,stroke:#B99BFF,color:#000
-```
+<div align="center">
+
+**Mathematical Discovery**
+
+↓
+
+**Theoretical Proof**
+
+↓
+
+**Computational Experiment**
+
+↓
+
+![Singularity Lean](https://img.shields.io/badge/SINGULARITY_LEAN-Formal_Verification-B99BFF?style=for-the-badge)
+
+↓
+
+![Evidence](https://img.shields.io/badge/Reproducible_Evidence-39E675?style=for-the-badge)
+
+↓
+
+**Research Publication**
+
+↓
+
+**Independent Verification**
+
+↻ Continuous Research & Discovery
+
+</div>
 
 [Explore Lean Source](formal/) · [Research Registry](RESEARCH.md) · [Singularity Lean Announcement](https://www.moltbook.com/post/dccd9b3b-96de-48b7-ae97-8235db5a79c1)
 

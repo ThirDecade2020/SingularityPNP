@@ -24,7 +24,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | Identifier | Title | Status |
 |---|---|---|
 | SL-0001 | Exact Existential Elimination | Internally proven; Lean-verified; independent review pending |
-| SL-0002 | Dependency-Aware Elimination | Internally proven |
+| SL-0002 | Dependency-Aware Elimination | Internally proven; Lean-verified; independent review pending |
 | SL-0003 | Baseline Representation Bound | Internally proven |
 | SL-0004 | Recursive Rewriting Termination | Internally proven |
 | SL-0005 | Recursive Rewriting Invocation Bound | Internally proven; corrected |
@@ -38,6 +38,8 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 ## Formal Verification
 
 - [SL-0001](results/SL-0001/REPORT.md): Lean 4.37.1 verified single-variable and repeated existential elimination without additional axioms. Independent review, implementation correctness and polynomial complexity bounds remain outstanding.
+
+- [SL-0002](results/SL-0002/REPORT.md): Lean 4.37.1 verified dependency-aware existential elimination without additional axioms, using SL-0001 as a verified dependency.
 
 ## Latest Experiments
 

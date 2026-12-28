@@ -1,0 +1,47 @@
+$ /Users/singularitymachines/.elan/bin/lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ /Users/singularitymachines/.elan/bin/lean -o formal/DAG.olean formal/DAG.lean
+'reachable_in_bounds' does not depend on any axioms
+'reachable_le_root' does not depend on any axioms
+'reachable_mem_range' depends on axioms: [propext, Quot.sound]
+'mem_reachableNodes' depends on axioms: [propext, Quot.sound]
+'reachableNodes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reachableCount_le_size' depends on axioms: [propext]
+'reachableCount_positive' depends on axioms: [propext, Quot.sound]
+'baseline_combination_bound' depends on axioms: [propext]
+'dedup_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_restriction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_image_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_count_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'combination_count_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_elimination_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_reachable_image' does not depend on any axioms
+'restriction_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_gate_children' depends on axioms: [propext]
+'baseline_gate_preserves_closure' depends on axioms: [propext]
+'baseline_restriction_image_closed' depends on axioms: [propext, Classical.choice]
+'baseline_restriction_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_combination_reachable' depends on axioms: [propext]
+'baseline_combination_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_elimination_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ /Users/singularitymachines/.elan/bin/lean formal/SL0006.lean
+'registrySize_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unfoldedGrowth_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unfoldedGrowth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separationDAG_size' depends on axioms: [propext]
+'separationDAG_size_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_roots_in_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_push_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separationDAG_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_rootA_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_rootB_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dag_unfolded_size_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_push_preserves_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dag_unfolded_size_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'separation_unfolded_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dag_unfolded_size_unique' depends on axioms: [propext]
+'SL0006' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VERIFICATION: 16/16 PASSED

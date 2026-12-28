@@ -28,7 +28,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0003 | Baseline Representation Bound | Internally proven; Lean-verified under baseline specification; independent review pending |
 | SL-0004 | Recursive Rewriting Termination | Internally proven; Lean-verified under abstract size-based evaluation model; independent review pending |
 | SL-0005 | Recursive Rewriting Invocation Bound | Internally proven (corrected); Lean-verified under abstract size-based evaluation model; independent review pending |
-| SL-0006 | DAG-Unfolding Separation | Internally proven |
+| SL-0006 | DAG-Unfolding Separation | Internally proven; Lean-verified for explicit unsimplified DAG construction; independent review pending |
 | SL-0007 | Boolean Rewriting Semantic Correctness | Internally proven |
 | SL-0008 | Restriction Semantic Correctness | Internally proven |
 | SL-0009 | Local Existential Elimination Correctness | Internally proven |
@@ -74,3 +74,5 @@ Maximum Discovery, Minimum Obscurity.
 - SL-0004 formal verification: [Report](results/SL-0004/REPORT.md).
 
 - SL-0005 formal verification: [Report](results/SL-0005/REPORT.md).
+
+- [SL-0006 Lean verification report](results/SL-0006/REPORT.md)

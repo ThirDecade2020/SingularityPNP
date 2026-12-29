@@ -1,0 +1,134 @@
+majority disabled: None
+Physical nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Structural nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Edges: [672, 716, 555, 313, 155, 63, 19, 0, 0]
+Peak physical: 185
+Peak edges: 716
+Registry: 280
+Allocations: 280
+Gate calls: 1768
+Elimination gate calls: 1599
+PASS: 9 semantic stages
+majority disabled: constants
+Physical nodes: [185, 250, 204, 138, 89, 54, 31, 17, 7]
+Structural nodes: [185, 250, 204, 138, 89, 54, 31, 17, 7]
+Edges: [672, 1031, 939, 722, 500, 268, 126, 50, 14]
+Peak physical: 250
+Peak edges: 1031
+Registry: 400
+Allocations: 400
+Gate calls: 3881
+Elimination gate calls: 3712
+PASS: 9 semantic stages
+majority disabled: interning
+Physical nodes: [673, 717, 636, 342, 192, 70, 22, 1, 1]
+Structural nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Edges: [672, 1031, 1005, 553, 263, 99, 23, 0, 0]
+Peak physical: 717
+Peak edges: 1031
+Registry: 0
+Allocations: 1843
+Gate calls: 1768
+Elimination gate calls: 1599
+PASS: 9 semantic stages
+majority disabled: idempotence
+Physical nodes: [185, 185, 121, 74, 42, 22, 11, 1, 1]
+Structural nodes: [185, 185, 121, 74, 42, 22, 11, 1, 1]
+Edges: [672, 716, 601, 400, 252, 148, 79, 0, 0]
+Peak physical: 185
+Peak edges: 716
+Registry: 284
+Allocations: 284
+Gate calls: 2607
+Elimination gate calls: 2438
+PASS: 9 semantic stages
+majority disabled: flattening
+Physical nodes: [185, 185, 123, 77, 46, 27, 16, 1, 1]
+Structural nodes: [185, 185, 123, 77, 46, 27, 16, 1, 1]
+Edges: [672, 716, 558, 318, 162, 72, 29, 0, 0]
+Peak physical: 185
+Peak edges: 716
+Registry: 290
+Allocations: 290
+Gate calls: 2218
+Elimination gate calls: 2049
+PASS: 9 semantic stages
+majority disabled: complement
+Physical nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Structural nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Edges: [672, 716, 555, 313, 155, 63, 19, 0, 0]
+Peak physical: 185
+Peak edges: 716
+Registry: 281
+Allocations: 281
+Gate calls: 1768
+Elimination gate calls: 1599
+PASS: 9 semantic stages
+random disabled: None
+Physical nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Structural nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Edges: [224, 240, 252, 272, 107, 0, 0, 0, 0]
+Peak physical: 73
+Peak edges: 272
+Registry: 136
+Allocations: 136
+Gate calls: 900
+Elimination gate calls: 843
+PASS: 9 semantic stages
+random disabled: constants
+Physical nodes: [73, 96, 105, 104, 89, 77, 72, 17, 4]
+Structural nodes: [73, 96, 105, 104, 89, 77, 72, 17, 4]
+Edges: [224, 345, 462, 634, 851, 1085, 896, 62, 5]
+Peak physical: 105
+Peak edges: 1085
+Registry: 310
+Allocations: 310
+Gate calls: 6489
+Elimination gate calls: 6432
+PASS: 9 semantic stages
+random disabled: interning
+Physical nodes: [225, 241, 265, 275, 110, 1, 1, 1, 1]
+Structural nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Edges: [224, 345, 492, 590, 165, 0, 0, 0, 0]
+Peak physical: 275
+Peak edges: 590
+Registry: 0
+Allocations: 808
+Gate calls: 900
+Elimination gate calls: 843
+PASS: 9 semantic stages
+random disabled: idempotence
+Physical nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Structural nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Edges: [224, 240, 258, 289, 113, 0, 0, 0, 0]
+Peak physical: 73
+Peak edges: 289
+Registry: 136
+Allocations: 136
+Gate calls: 929
+Elimination gate calls: 872
+PASS: 9 semantic stages
+random disabled: flattening
+Physical nodes: [73, 73, 63, 57, 34, 1, 1, 1, 1]
+Structural nodes: [73, 73, 63, 57, 34, 1, 1, 1, 1]
+Edges: [224, 240, 254, 277, 108, 0, 0, 0, 0]
+Peak physical: 73
+Peak edges: 277
+Registry: 140
+Allocations: 140
+Gate calls: 916
+Elimination gate calls: 859
+PASS: 9 semantic stages
+random disabled: complement
+Physical nodes: [73, 73, 61, 52, 40, 28, 13, 1, 1]
+Structural nodes: [73, 73, 61, 52, 40, 28, 13, 1, 1]
+Edges: [224, 240, 252, 272, 226, 162, 40, 0, 0]
+Peak physical: 73
+Peak edges: 272
+Registry: 167
+Allocations: 167
+Gate calls: 1102
+Elimination gate calls: 1045
+PASS: 9 semantic stages
+PASS: 12 configurations
+PASS: 108 semantic stages

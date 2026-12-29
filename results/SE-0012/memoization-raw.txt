@@ -1,0 +1,40 @@
+majority memoized: False
+Nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Requests: 6612
+Computations: 6612
+Hits: 0
+Peak cache: 0
+Registry: 282
+Elimination ms: 2.989
+PASS: 9 semantic stages
+majority memoized: True
+Nodes: [185, 185, 121, 74, 42, 22, 10, 1, 1]
+Requests: 4703
+Computations: 1271
+Hits: 3432
+Peak cache: 370
+Registry: 282
+Elimination ms: 2.122
+PASS: 9 semantic stages
+Computation reduction: 80.78 %
+random memoized: False
+Nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Requests: 3202
+Computations: 3202
+Hits: 0
+Peak cache: 0
+Registry: 138
+Elimination ms: 1.337
+PASS: 9 semantic stages
+random memoized: True
+Nodes: [73, 73, 61, 52, 33, 1, 1, 1, 1]
+Requests: 2030
+Computations: 579
+Hits: 1451
+Peak cache: 146
+Registry: 138
+Elimination ms: 1.132
+PASS: 9 semantic stages
+Computation reduction: 81.92 %
+PASS: 36 semantic stages
+PASS: Memoized per-stage bounds

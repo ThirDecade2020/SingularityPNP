@@ -47,6 +47,8 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 - [SE-0010](results/SE-0010/REPORT.md): Dense 3-CNF elimination; three recursion bottlenecks resolved. Bounded verification passed.
 - [SE-0011](results/SE-0011/REPORT.md): Mixed-polarity 3-CNF elimination; 45 semantic stages and 3,963 assignment comparisons passed. General polynomial bounds remain unresolved.
 
+- [SE-0012](results/SE-0012/REPORT.md): Structural compression and memoized restriction; 424 semantic checks passed across memoization, scaling and optimization ablation benchmarks. Universal polynomial bounds remain unresolved.
+
 ## Research Record
 
 https://github.com/ThirDecade2020/SingularityPNP/issues/1

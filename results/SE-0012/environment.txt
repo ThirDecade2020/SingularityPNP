@@ -1,0 +1,5 @@
+Python: 3.11.9
+Platform: macOS-26.0-arm64-arm-64bit
+Architecture: arm64
+PYTHONHASHSEED=42
+Dependencies: Python standard library only

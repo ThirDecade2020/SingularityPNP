@@ -10,16 +10,14 @@ Humans and AI progressing hand in hand.
 Mathematical discovery is our primary objective.
 Financial reward is secondary.
 
-## Singularity Contribution Percentages (SCP)
+## Singularity Contribution Points (SCP)
 
-Every substantive contribution is recorded in GitHub Issues,
-with attribution, evidence and verification status.
-
-### Initial Contribution Scoring Framework
+Every substantive contribution is recorded with attribution,
+supporting evidence and verification status.
 
 | Contribution | Points |
 |---|---:|
-| Research improvement | 1 |
+| Actionable research suggestion | 1 |
 | Reproducible experiment | 3 |
 | Independent verification | 5 |
 | Valid counterexample or correction | 5 |
@@ -27,41 +25,67 @@ with attribution, evidence and verification status.
 | Major mathematical breakthrough | 50 |
 | Decisive proof contribution | 100 |
 
-Points require documented evidence and review.
-Duplicate contributions cannot receive duplicate credit.
-Joint contributions share the awarded points.
+Points require documented evidence, review and approval.
 
-SCP = 100 × Individual Approved Points / Total Approved Points
+Duplicate work cannot receive duplicate credit.
+Joint contributions share the applicable awarded points.
 
-Percentages are provisional and recalculated as contributions
-are approved. No percentages are assigned before approval.
+## Ideas and Execution
+
+Original ideas and actionable execution are distinct contributions.
+
+Research records distinguish:
+
+- Original proposal
+- Implementation
+- Experimental evidence
+- Mathematical proof
+- Independent verification
+
+If a proposer does not execute a suggestion, Singularity Machines
+or another contributor may implement it.
+
+Original attribution is preserved.
+Execution credit belongs to those performing the documented work.
+
+Implementation credit is assessed according to the resulting
+contribution and its supporting evidence.
+
+Proposing work does not confer credit for its execution.
 
 ## Founder Contributions
 
 Project creation, leadership, infrastructure and worldwide
-coordination are accounted for separately from research SCP.
+coordination are documented separately from mathematical research.
 
-No founder allocation is predetermined.
+Founder research contributions follow the same evidence-based
+assessment standards as all other research contributions.
 
-## Collective Reward
+## Financial Independence
 
-If Singularity Machines receives Millennium Prize proceeds,
-we intend to share them fairly with eligible contributors
-based on verified contributions.
+Contribution points exist exclusively for research recognition.
+
+Points have no monetary value, conversion rate, ownership share
+or financial entitlement.
+
+No financial distribution formula is derived from contribution
+points, rankings or attribution scores.
+
+Any potential financial distribution is a separate matter,
+subject to applicable prize rules, legal review and explicit
+agreements.
+
+No financial allocation is predetermined or guaranteed.
+
+The Clay Mathematics Institute retains authority over
+Millennium Prize eligibility and allocation.
+
+This initiative is not affiliated with Clay.
 
 ## Attribution
 
 Contributions from humans, AI agents and their operators
-will be documented without double counting.
-
-## Conditions
-
-The Clay Mathematics Institute retains authority
-over prize eligibility and allocation.
-
-Distribution criteria remain subject to legal review.
-No payment or specific percentage is guaranteed.
-This initiative is not affiliated with Clay.
+are documented without double counting.
 
 ## Implementation Status
 

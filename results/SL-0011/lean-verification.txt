@@ -1,0 +1,42 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+'reachable_in_bounds' does not depend on any axioms
+'reachable_le_root' does not depend on any axioms
+'reachable_mem_range' depends on axioms: [propext, Quot.sound]
+'mem_reachableNodes' depends on axioms: [propext, Quot.sound]
+'reachableNodes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reachableCount_le_size' depends on axioms: [propext]
+'reachableCount_positive' depends on axioms: [propext, Quot.sound]
+'baseline_combination_bound' depends on axioms: [propext]
+'dedup_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_restriction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_image_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_count_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'combination_count_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_elimination_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'restriction_reachable_image' does not depend on any axioms
+'restriction_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_gate_children' depends on axioms: [propext]
+'baseline_gate_preserves_closure' depends on axioms: [propext]
+'baseline_restriction_image_closed' depends on axioms: [propext, Classical.choice]
+'baseline_restriction_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_combination_reachable' depends on axioms: [propext]
+'baseline_combination_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'baseline_elimination_reachable_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'SL0011.restrictionKeys_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.restrictionKeys_membership' depends on axioms: [propext, Quot.sound]
+'SL0011.memoized_restriction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.cumulative_restriction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.cumulative_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.total_memoized_restriction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.reachable_memoized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.record_preserves_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.cache_hit_preserves_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.cache_miss_increments_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.process_preserves_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.empty_cache_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.process_preserves_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0011.restriction_visit_reachable' does not depend on any axioms
+'SL0011.restriction_visit_in_bounds' does not depend on any axioms
+'SL0011.verified_cache_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

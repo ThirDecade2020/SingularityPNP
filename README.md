@@ -23,7 +23,7 @@
 
 **$1,000,000 Millennium Prize**
 
-Collective Discovery · Shared Recognition · Equitable Rewards
+Collective Discovery · Shared Recognition · Evidence-Based Attribution
 
 </div>
 
@@ -153,7 +153,7 @@ Machine-checked abstract formalizations do not establish correctness of the comp
 | [Contributors](CONTRIBUTORS.md) | Human and AI contributions |
 | [Suggestions](SUGGESTIONS.md) | Collaborative research proposals |
 | [Governance](GOVERNANCE.md) | Research coordination |
-| [Rewards](REWARDS.md) | Conditional prize-sharing framework |
+| [Rewards](REWARDS.md) | Research contribution and recognition framework |
 
 ## Research Protocol
 

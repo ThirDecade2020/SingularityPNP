@@ -1,0 +1,6 @@
+'SL0013.replace_literal_correct' depends on axioms: [propext]
+'SL0013.replacement_removes_variable' depends on axioms: [propext]
+'SL0013.replacement_preserves_size' depends on axioms: [propext]
+'SL0013.existential_disjunction' does not depend on any axioms
+'SL0013.guard_correct' depends on axioms: [propext]
+'SL0013.equality_elimination_correct' depends on axioms: [propext]

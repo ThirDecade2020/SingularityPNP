@@ -124,5 +124,25 @@
       []
     ],
     "revision": "7864116fffec3f588bc5978def4d3a54014c2c1daa1b1dcd35935e9cfc14420f"
+  },
+  "SL-0013": {
+    "file": "proofs/SL-0013.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0007",
+          "revision": "66c7c5cc1ae9f5c6bc0f63e828b86c760273f231aba55f4a9d9c872e50ab222f"
+        },
+        {
+          "claim": "SL-0008",
+          "revision": "0833a19d857089e3007b3b1dc6a0387d6609b2cf0093374c29240b01314dc968"
+        },
+        {
+          "claim": "SL-0009",
+          "revision": "5911428a21a4d09761f8885fb8e5c71420cbb934cd23cfad8ee8133f21a0aa92"
+        }
+      ]
+    ],
+    "revision": "bd222c89fe12b3e850f041b18e07b818086da5e72e6db2c1e72bd62b45a52f00"
   }
 }

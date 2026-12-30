@@ -1,0 +1,53 @@
+1. Independent equality pairs
+2 13 13
+3 19 19
+4 25 25
+5 43 31
+6 77 37
+7 143 43
+8 273 49
+9 531 55
+10 1045 61
+11 2071 67
+12 4121 73
+2. Connected equality pairs
+2 14 14
+3 21 21
+4 28 28
+5 35 35
+6 42 42
+7 49 49
+8 72 56
+9 108 63
+10 165 70
+11 256 77
+12 402 84
+3–4. Strict 3-CNF selector counterexample and repair
+2 18 18
+3 24 24
+4 30 30
+5 45 36
+6 79 42
+7 145 48
+8 275 54
+9 533 60
+10 1047 66
+11 2073 72
+12 4123 78
+5–6. Planted constraints and equality substitution
+6 42 63 63 35 63 25
+6 43 63 63 35 63 25
+6 44 63 63 24 63 25
+8 42 83 83 48 83 32
+8 43 83 83 50 83 31
+8 44 83 83 69 83 32
+10 42 103 123 123 103 41
+10 43 103 130 118 103 40
+10 44 103 109 91 103 40
+12 42 123 178 174 123 48
+12 43 123 267 240 123 46
+12 44 123 198 198 123 49
+7. Signed equivalence substitution
+PASS: 1984 semantic comparisons
+PASS: 219 exact structural comparisons
+PASS: All benchmark families

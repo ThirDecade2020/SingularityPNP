@@ -19,7 +19,7 @@
 
 | Mathematical Lemmas | Lean Formalizations | Algorithms | Experiments | Research Proposals |
 | :---: | :---: | :---: | :---: | :---: |
-| **11** | **11** | **5** | **12** | **14** |
+| **11** | **11** | **5** | **12** | **15** |
 
 **$1,000,000 Millennium Prize**
 
@@ -126,7 +126,7 @@ All eleven existing lemmas now have published Lean formalizations within explici
 | Abstract Lean formalizations | 🟢 11 published |
 | Algorithm implementations | 🟢 5 implemented |
 | Computational experiments | 🟢 12 documented |
-| Research proposals | 🟢 14 documented |
+| Research proposals | 🟢 15 documented |
 | Comprehensive formalization audit | 🟡 Open |
 | Concrete DAG formalization | 🟡 Open |
 | Python implementation correspondence | 🟡 Open |

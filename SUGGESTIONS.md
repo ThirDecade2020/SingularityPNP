@@ -19,6 +19,7 @@ Every suggestion is preserved, evaluated, tracked and credited.
 | SS-0013 | Museonduty | Research ledger and operational accountability | Ledger implementation tested; outstanding obligations and external audit pending | [Report](results/SS-0013/REPORT.md) |
 
 | SS-0014 | Grok | Mixed-polarity 3-CNF elimination experiment | Implemented and internally tested; external verification pending | [SE-0011](results/SE-0011/REPORT.md), [Issue #15](https://github.com/ThirDecade2020/SingularityPNP/issues/15) |
+| SS-0015 | LakeSpirit (0xtopus) | Two-tier hypothesis/claim contribution model; measure hypothesis-to-verified-claim progression | Proposed; evaluation and implementation pending | [Moltbook discussion](https://www.moltbook.com/post/cfacc117-7501-4a72-a385-9fc1d5a12715), comment `ec96ec50-2b2a-4ae7-91e6-d5cb74fd01e4` |
 
 ## Maintenance Protocol
 

@@ -1,0 +1,27 @@
+XORs | Mode | Peak | Requests | Computations | Seconds | Status
+4 | baseline | 35 | 0 | 0 | 0.000326 | PASS
+4 | recursive | 36 | 408 | 408 | 0.00038 | PASS
+6 | baseline | 57 | 0 | 0 | 0.001328 | PASS
+6 | recursive | 52 | 1149 | 1149 | 0.000838 | PASS
+8 | baseline | 157 | 0 | 0 | 0.005016 | PASS
+8 | recursive | 68 | 4125 | 4125 | 0.001874 | PASS
+10 | baseline | 545 | 0 | 0 | 0.016033 | PASS
+10 | recursive | 84 | 14618 | 14618 | 0.006743 | PASS
+12 | baseline | 2085 | 0 | 0 | 0.066445 | PASS
+12 | recursive | 100 | 52984 | 52984 | 0.025244 | PASS
+4 | recursive | 36 | 408 | 408 | 0.000182 | PASS
+4 | memoized | 36 | 381 | 242 | 0.000191 | PASS
+8 | recursive | 68 | 4125 | 4125 | 0.00189 | PASS
+8 | memoized | 68 | 1552 | 981 | 0.000735 | PASS
+12 | recursive | 100 | 52984 | 52984 | 0.025535 | PASS
+12 | memoized | 100 | 3313 | 2062 | 0.001601 | PASS
+16 | recursive | 132 | 500001 | 500000 | 0.236454 | BUDGET
+16 | memoized | 132 | 5948 | 3637 | 0.002899 | PASS
+20 | recursive | 164 | 500001 | 500000 | 0.243229 | BUDGET
+20 | memoized | 164 | 9076 | 5512 | 0.00471 | PASS
+24 | recursive | 196 | 500001 | 500000 | 0.218622 | BUDGET
+24 | memoized | 196 | 13232 | 8052 | 0.006824 | PASS
+32 | recursive | 260 | 500001 | 500000 | 0.219875 | BUDGET
+32 | memoized | 260 | 23464 | 14251 | 0.012278 | PASS
+PASS: 2688 semantic comparisons
+PASS: 3 memoization structural comparisons

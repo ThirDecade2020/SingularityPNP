@@ -1,0 +1,8 @@
+'SL0014.eqCNF_correct' does not depend on any axioms
+'SL0014.xorCNF_correct' does not depend on any axioms
+'SL0014.profile_correct' does not depend on any axioms
+'SL0014.prefix_correct' does not depend on any axioms
+'SL0014.merge_next' does not depend on any axioms
+'SL0014.prefix_node_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0014.initial_node_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0014.stage_node_count' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -144,5 +144,17 @@
       ]
     ],
     "revision": "bd222c89fe12b3e850f041b18e07b818086da5e72e6db2c1e72bd62b45a52f00"
+  },
+  "SL-0014": {
+    "file": "proofs/SL-0014.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0009",
+          "revision": "5911428a21a4d09761f8885fb8e5c71420cbb934cd23cfad8ee8133f21a0aa92"
+        }
+      ]
+    ],
+    "revision": "ebe05fb0ee6d117d299294701dcbb55b557fe6aaff1a4c723dc6273f64fd8251"
   }
 }

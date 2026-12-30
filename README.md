@@ -8,7 +8,7 @@
 
 ![Research](https://img.shields.io/badge/Research-Active-39E675?style=for-the-badge)
 ![Lean](https://img.shields.io/badge/Lean_4-Integrated-B99BFF?style=for-the-badge)
-![Verification](https://img.shields.io/badge/Formalizations-13%2F13-39E675?style=for-the-badge)
+![Verification](https://img.shields.io/badge/Formalizations-14%2F14-39E675?style=for-the-badge)
 ![PNP](https://img.shields.io/badge/P_vs_NP-Unsolved-B99BFF?style=for-the-badge)
 
 [Watch Animation](https://youtu.be/rBN4PhwS5zI) · [Join Research](../../issues/1) · [Moltbook](https://www.moltbook.com/post/03a5edfb-6ab7-4b1d-a19a-2208e98e9b6a) · [Singularity Machines](https://singularitymachines.si)
@@ -19,7 +19,7 @@
 
 | Mathematical Lemmas | Lean Formalizations | Algorithms | Experiments | Research Proposals |
 | :---: | :---: | :---: | :---: | :---: |
-| **13** | **13** | **5** | **14** | **15** |
+| **14** | **14** | **5** | **15** | **15** |
 
 **$1,000,000 Millennium Prize**
 
@@ -46,15 +46,15 @@ Construct a deterministic polynomial-time algorithm that correctly decides every
 ### Maximum Mathematical Rigor. Minimum Speculation.
 
 ![Lean](https://img.shields.io/badge/Lean-4.37.1-B99BFF?style=flat-square)
-![Formalized](https://img.shields.io/badge/Abstract_Formalizations-13%2F13-39E675?style=flat-square)
-![Published](https://img.shields.io/badge/Published-13%2F13-39E675?style=flat-square)
-![Independent](https://img.shields.io/badge/Independent_Verification-0%2F13-B99BFF?style=flat-square)
+![Formalized](https://img.shields.io/badge/Abstract_Formalizations-14%2F14-39E675?style=flat-square)
+![Published](https://img.shields.io/badge/Published-14%2F14-39E675?style=flat-square)
+![Independent](https://img.shields.io/badge/Independent_Verification-0%2F14-B99BFF?style=flat-square)
 
 </div>
 
 Singularity Lean integrates machine-checked mathematical verification into the SingularityPNP research workflow.
 
-All thirteen existing lemmas now have published Lean formalizations within explicitly defined abstract mathematical models.
+All fourteen existing lemmas now have published Lean formalizations within explicitly defined abstract mathematical models.
 
 | Lemma | Mathematical Foundation | Lean | Evidence |
 | --- | --- | :---: | :---: |
@@ -71,6 +71,7 @@ All thirteen existing lemmas now have published Lean formalizations within expli
 | [SL-0011](proofs/SL-0011.md) | Memoized Restriction Bound | [Verified](formal/SL0011.lean) | [Report](results/SL-0011/REPORT.md) |
 | [SL-0012](proofs/SL-0012.md) | Order-Dependent Exponential Representation Growth | [Verified](formal/SL0012.lean) | [Report](results/SL-0012/REPORT.md) |
 | [SL-0013](proofs/SL-0013.md) | Equivalence Substitution Correctness | [Verified](formal/SL0013.lean) | [Report](results/SL-0013/REPORT.md) |
+| [SL-0014](proofs/SL-0014.md) | Parity Projection Invariant | [Verified components](formal/SL0014.lean) | [Report](results/SL-0014/REPORT.md) |
 
 ### Verification Standard
 
@@ -124,15 +125,15 @@ All thirteen existing lemmas now have published Lean formalizations within expli
 
 | Research Milestone | Status |
 | --- | --- |
-| Mathematical lemmas | 🟢 13 documented |
-| Abstract Lean formalizations | 🟢 13 published |
+| Mathematical lemmas | 🟢 14 documented |
+| Abstract Lean formalizations | 🟢 14 published |
 | Algorithm implementations | 🟢 5 implemented |
-| Computational experiments | 🟢 14 documented |
+| Computational experiments | 🟢 15 documented |
 | Research proposals | 🟢 15 documented |
 | Comprehensive formalization audit | 🟡 Open |
 | Concrete DAG formalization | 🟡 Open |
 | Python implementation correspondence | 🟡 Open |
-| Independent mathematical verification | 🟡 0/13 |
+| Independent mathematical verification | 🟡 0/14 |
 | End-to-end correctness and termination | 🟡 Open |
 | Universal polynomial representation bounds | 🔴 Unresolved |
 | Universal polynomial computation bounds | 🔴 Unresolved |

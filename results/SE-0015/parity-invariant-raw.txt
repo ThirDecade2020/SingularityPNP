@@ -1,0 +1,20 @@
+2 XOR gates | Peak: 19
+3 XOR gates | Peak: 28
+4 XOR gates | Peak: 36
+5 XOR gates | Peak: 44
+6 XOR gates | Peak: 52
+7 XOR gates | Peak: 60
+8 XOR gates | Peak: 68
+9 XOR gates | Peak: 76
+10 XOR gates | Peak: 84
+11 XOR gates | Peak: 92
+12 XOR gates | Peak: 100
+13 XOR gates | Peak: 108
+14 XOR gates | Peak: 116
+15 XOR gates | Peak: 124
+16 XOR gates | Peak: 132
+24 XOR gates | Peak: 196
+32 XOR gates | Peak: 260
+64 XOR gates | Peak: 516
+128 XOR gates | Peak: 1028
+PASS: 364 exact structural and size comparisons

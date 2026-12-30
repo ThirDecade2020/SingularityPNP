@@ -1,0 +1,12 @@
+PASS: m=2 block_peak=13 interleaved_peak=13 strict_3CNF_final=9
+PASS: m=3 block_peak=19 interleaved_peak=19 strict_3CNF_final=15
+PASS: m=4 block_peak=25 interleaved_peak=25 strict_3CNF_final=25
+PASS: m=5 block_peak=43 interleaved_peak=31 strict_3CNF_final=43
+PASS: m=6 block_peak=77 interleaved_peak=37 strict_3CNF_final=77
+PASS: m=7 block_peak=143 interleaved_peak=43 strict_3CNF_final=143
+PASS: m=8 block_peak=273 interleaved_peak=49 strict_3CNF_final=273
+PASS: m=9 block_peak=531 interleaved_peak=55 strict_3CNF_final=531
+PASS: m=10 block_peak=1045 interleaved_peak=61 strict_3CNF_final=1045
+PASS: 108 exact structural comparisons
+PASS: 9 strict 3-CNF reductions
+PASS: 9 interleaved elimination comparisons

@@ -117,5 +117,12 @@
       []
     ],
     "revision": "723ae9baf7bf248c74ff0395d86b45821fdb8e82801a32f2503d48b2f9c98138"
+  },
+  "SL-0012": {
+    "file": "proofs/SL-0012.md",
+    "derivations": [
+      []
+    ],
+    "revision": "7864116fffec3f588bc5978def4d3a54014c2c1daa1b1dcd35935e9cfc14420f"
   }
 }

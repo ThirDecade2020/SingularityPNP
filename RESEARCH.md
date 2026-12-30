@@ -34,7 +34,8 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0009 | Local Existential Elimination Correctness | Internally proven; Lean-verified under abstract expression model with executable correctness and termination; independent review pending |
 | SL-0010 | Compaction Semantic Correctness | Internally proven; Lean-verified under abstract expression and registry model; final theorem axiom-free; independent review pending |
 | SL-0011 | Memoized Restriction Bound | Internally proven; Lean-verified under abstract DAG traversal and cache model; independent review pending |
-| SH-0001 | Universal Polynomial Representation | Open |
+| SL-0012 | Order-Dependent Exponential Representation Growth | Internally proven for the reference rules; Lean-verified abstract branch recurrence and distinctness; implementation correspondence argued and experimentally tested; independent review pending |
+| SH-0001 | Universal Polynomial Representation | Open in general; fixed block-order reference bound refuted by SL-0012 |
 
 ## Formal Verification
 
@@ -48,6 +49,8 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 - [SE-0011](results/SE-0011/REPORT.md): Mixed-polarity 3-CNF elimination; 45 semantic stages and 3,963 assignment comparisons passed. General polynomial bounds remain unresolved.
 
 - [SE-0012](results/SE-0012/REPORT.md): Structural compression and memoized restriction; 424 semantic checks passed across memoization, scaling and optimization ablation benchmarks. Universal polynomial bounds remain unresolved.
+
+- [SE-0013](results/SE-0013/REPORT.md): Adversarial elimination order; 108 structural comparisons, nine strict 3-CNF reductions and nine interleaved order comparisons passed.
 
 ## Research Record
 
@@ -89,3 +92,5 @@ Maximum Discovery, Minimum Obscurity.
 - [SL-0010 Lean verification report](results/SL-0010/REPORT.md)
 
 - [SL-0011 Lean verification report](results/SL-0011/REPORT.md)
+
+- [SL-0012 Lean verification report](results/SL-0012/REPORT.md)

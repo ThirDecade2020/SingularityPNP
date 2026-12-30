@@ -156,5 +156,21 @@
       ]
     ],
     "revision": "ebe05fb0ee6d117d299294701dcbb55b557fe6aaff1a4c723dc6273f64fd8251"
+  },
+  "SL-0015": {
+    "file": "proofs/SL-0015.md",
+    "derivations": [
+      [
+        {
+          "claim": "SL-0009",
+          "revision": "5911428a21a4d09761f8885fb8e5c71420cbb934cd23cfad8ee8133f21a0aa92"
+        },
+        {
+          "claim": "SL-0014",
+          "revision": "ebe05fb0ee6d117d299294701dcbb55b557fe6aaff1a4c723dc6273f64fd8251"
+        }
+      ]
+    ],
+    "revision": "fa609f21795e604b9d16663fb46f018af7bd211287b18cd162c62792aad29065"
   }
 }

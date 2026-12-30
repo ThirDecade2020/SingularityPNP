@@ -1,0 +1,11 @@
+'SL0015.flip_involutive' does not depend on any axioms
+'SL0015.map_flip_involutive' depends on axioms: [propext]
+'SL0015.signature_injective' depends on axioms: [propext]
+'SL0015.opposite_signatures_distinct' depends on axioms: [propext]
+'SL0015.decision_node_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0015.complete_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0015.complete_edges_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0015.stage_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0015.decision_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SL0015.flip_cancellation' does not depend on any axioms
+'SL0015.clique_projection_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

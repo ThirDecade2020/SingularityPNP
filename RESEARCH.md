@@ -37,6 +37,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 | SL-0012 | Order-Dependent Exponential Representation Growth | Internally proven for the reference rules; Lean-verified abstract branch recurrence and distinctness; implementation correspondence argued and experimentally tested; independent review pending |
 | SL-0013 | Equivalence Substitution Correctness | Lean-verified under abstract expression model; independent review pending |
 | SL-0014 | Parity Projection Invariant | Lean-verified semantics and count arithmetic; structural proof documented; independent review pending |
+| SL-0015 | Complete-Graph Parity Expansion | Structural lower bound documented; Lean-verified distinctness, count arithmetic and compact projection equivalence; independent review pending |
 | SH-0001 | Universal Polynomial Representation | Open in general; fixed block-order reference bound refuted by SL-0012 |
 
 ## Formal Verification
@@ -55,6 +56,7 @@ Worldwide collaborative mathematical research toward resolving P versus NP.
 - [SE-0013](results/SE-0013/REPORT.md): Adversarial elimination order; 108 structural comparisons, nine strict 3-CNF reductions and nine interleaved order comparisons passed.
 - [SE-0014](results/SE-0014/REPORT.md): Progressive elimination optimization; 1,984 semantic and 219 structural comparisons passed.
 - [SE-0015](results/SE-0015/REPORT.md): Parity projection and memoized traversal; 2,688 semantic and 367 structural comparisons passed.
+- [SE-0016](results/SE-0016/REPORT.md): Interconnected parity expansion; 3,616 semantic and 78 exact structural comparisons passed.
 
 ## Research Record
 
@@ -102,3 +104,5 @@ Maximum Discovery, Minimum Obscurity.
 - [SL-0013 Lean verification report](results/SL-0013/REPORT.md)
 
 - [SL-0014 Lean verification report](results/SL-0014/REPORT.md)
+
+- [SL-0015 Lean verification report](results/SL-0015/REPORT.md)

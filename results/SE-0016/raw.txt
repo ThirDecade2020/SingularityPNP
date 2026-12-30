@@ -1,0 +1,27 @@
+1. Network semantic verification
+Cycle 4 4 33 34 321 16
+Ladder 4 4 33 34 323 16
+Complete 4 6 45 47 437 64
+Cycle 6 6 49 50 649 64
+Ladder 6 7 55 63 751 128
+Complete 6 15 103 145 1424 256
+Cycle 8 8 65 66 1137 256
+Ladder 8 10 77 117 1476 1024
+Complete 8 28 185 467 3864 256
+Cycle 10 10 81 82 1780 1024
+Ladder 10 13 99 219 2619 256
+Complete 10 45 291 1661 10535 256
+2. Complete-graph exact structural verification
+3 intermediate: 25 final: 15 compact: 11 peak edges: 48
+4 intermediate: 47 final: 33 compact: 25 peak edges: 96
+5 intermediate: 83 final: 65 compact: 45 peak edges: 204
+6 intermediate: 145 final: 123 compact: 71 peak edges: 452
+7 intermediate: 257 final: 231 compact: 103 peak edges: 1004
+8 intermediate: 467 final: 437 compact: 141 peak edges: 2228
+9 intermediate: 871 final: 837 compact: 185 peak edges: 4924
+10 intermediate: 1661 final: 1623 compact: 235 peak edges: 10820
+11 intermediate: 3221 final: 3179 compact: 291 peak edges: 23628
+12 intermediate: 6319 final: 6273 compact: 353 peak edges: 51284
+14 intermediate: 24809 final: 24755 compact: 495 peak edges: 237668
+PASS: 3616 semantic comparisons
+PASS: 78 exact structural comparisons

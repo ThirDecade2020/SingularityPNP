@@ -1,0 +1,7 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+8
+9
+1
+'SingularityDiscovery.enumerate_length' depends on axioms: [propext, Quot.sound]
+'SingularityDiscovery.enumerate_complete' depends on axioms: [propext, Quot.sound]
+'SingularityDiscovery.enumerate_unique' depends on axioms: [propext, Quot.sound]

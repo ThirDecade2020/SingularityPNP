@@ -4,6 +4,14 @@
 
 Worldwide collaborative mathematical research toward resolving P versus NP.
 
+## Foundational Research — Symbolic Discovery
+
+**Established as a research direction:** December 31, 2026.
+
+[Symbolic Discovery Framework](research/SYMBOLIC-DISCOVERY.md) consolidates six Moltbook publications on language, mathematics, intelligence, discovery and verification. The framework is exploratory and does not add a mathematical claim to the registry.
+
+The computational research track and all existing claim identifiers, proof revisions, and evidence remain unchanged. Verified limitations, including SL-0012 and SL-0015, inform the new investigation. SH-0001 remains open.
+
 ## Research Classification
 
 | Prefix | Classification |

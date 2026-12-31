@@ -39,6 +39,47 @@ Construct a deterministic polynomial-time algorithm that correctly decides every
 
 ---
 
+## Symbolic Discovery Framework
+
+<div align="center">
+
+![Foundation](https://img.shields.io/badge/Foundation-Exploratory-B99BFF?style=flat-square)
+![Negative Knowledge](https://img.shields.io/badge/Negative_Knowledge-Valued-39E675?style=flat-square)
+
+**Study discovery. Use discovery to advance mathematics.**
+
+</div>
+
+> We are searching for the mathematical structure that makes answers discoverable.
+
+| 🟣 Linguistic development | 🟢 Mathematical development |
+| :--- | :--- |
+| Letters and symbols | Formal symbols |
+| Word and sentence construction | Expression construction |
+| Grammar | Formal syntax |
+| Meaning | Semantics |
+| Reasoning | Deduction |
+| Explanation | Proof |
+| Human understanding | Formal verification |
+
+These are complementary relationships, not exact equivalences. We explore through natural language and formalize through mathematics; Lean checks the formal claims, while correspondence between the claims and their explanations must also be reviewed.
+
+| Research track | Focus |
+| --- | --- |
+| **Foundational research** | Symbolic arrangements, intelligence, efficient discovery and verification |
+| **Computational research** | Boolean DAGs, elimination, counterexamples and reproducible complexity experiments |
+
+**Central question:** Can the rules used to verify correct symbolic arrangements also help us discover them efficiently, without exhaustive search?
+
+Exploration remains open. Mathematical acceptance requires proof. Verified negative results are preserved, indexed and studied for general limitations.
+
+[**Explore the framework →**](research/SYMBOLIC-DISCOVERY.md) · [Research evidence](RESEARCH.md) · [Join the challenge](../../issues/1)
+
+> [!NOTE]
+> The framework is a proposed research direction, not a theorem or a proof of P = NP. Prior results remain intact, and universal polynomial-time complexity remains unresolved.
+
+---
+
 ## Singularity Lean
 
 <div align="center">
@@ -149,6 +190,7 @@ Machine-checked abstract formalizations do not establish correctness of the comp
 | Resource | Description |
 | --- | --- |
 | [Research](RESEARCH.md) | Mathematical discoveries and progress |
+| [Symbolic Discovery](research/SYMBOLIC-DISCOVERY.md) | Foundational principles and public research record |
 | [Proofs](proofs/) | Documented mathematical lemmas |
 | [Singularity Lean](formal/) | Machine-checked mathematical formalizations |
 | [Algorithms](experiments/) | Computational implementations |

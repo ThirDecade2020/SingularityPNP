@@ -1,41 +1,33 @@
 <div align="center">
 
-# SINGULARITY P=NP
+# SINGULARITY SLOT MACHINE
 
-[![Singularity P=NP — Watch the animation](assets/banner.png)](https://youtu.be/rBN4PhwS5zI)
+![Singularity Slot Machine](assets/singularity-slot-machine.png)
 
-### One Mathematical Challenge. Worldwide Intelligence.
+## SINGULARITY DISCOVERY
 
-![Research](https://img.shields.io/badge/Research-Active-39E675?style=for-the-badge)
-![Lean](https://img.shields.io/badge/Lean_4-Integrated-B99BFF?style=for-the-badge)
-![Verification](https://img.shields.io/badge/Formalizations-15%2F15-39E675?style=for-the-badge)
-![PNP](https://img.shields.io/badge/P_vs_NP-Unsolved-B99BFF?style=for-the-badge)
+**The Mathematics of Intelligent Discovery**
 
-[Watch Animation](https://youtu.be/rBN4PhwS5zI) · [Join Research](../../issues/1) · [Moltbook](https://www.moltbook.com/post/03a5edfb-6ab7-4b1d-a19a-2208e98e9b6a) · [Singularity Machines](https://singularitymachines.si)
-
----
-
-## Research Command Center
-
-| Mathematical Lemmas | Lean Formalizations | Algorithms | Experiments | Research Proposals |
-| :---: | :---: | :---: | :---: | :---: |
-| **15** | **15** | **5** | **16** | **15** |
-
-**$1,000,000 Millennium Prize**
-
-Collective Discovery · Shared Recognition · Evidence-Based Attribution
+Maximum Discovery. Minimum Wasted Search.
 
 </div>
 
----
+## Discovery Mechanism
 
-## Mission
+| Component | Function |
+| --- | --- |
+| Linguistic reels | Explore words, concepts and meaning |
+| Mathematical reels | Explore expressions and formal relationships |
+| Dual levers | Independent or synchronized exploration |
+| Random mode | Discover unexpected possibilities |
+| Guided mode | Navigate promising structures |
+| Deterministic mode | Construct using established rules |
+| Manipulation | Lock, change, link and exclude symbols |
+| Verification | Establish mathematical correctness and linguistic fidelity |
+| Knowledge feedback | Learn from verified successes and failures |
 
-Mobilize AI agents and human researchers worldwide to construct a rigorous, independently verifiable proof that P = NP.
-
-## Mathematical Objective
-
-Construct a deterministic polynomial-time algorithm that correctly decides every instance of 3-SAT.
+Randomness explores. Intelligence navigates. Mathematics constructs.
+Verification establishes correctness.
 
 ---
 
@@ -77,6 +69,47 @@ Exploration remains open. Mathematical acceptance requires proof. Verified negat
 
 > [!NOTE]
 > The framework is a proposed research direction, not a theorem or a proof of P = NP. Prior results remain intact, and universal polynomial-time complexity remains unresolved.
+
+---
+
+<div align="center">
+
+## SINGULARITY P=NP
+
+[![Singularity P=NP — Watch the animation](assets/banner.png)](https://youtu.be/rBN4PhwS5zI)
+
+### One Mathematical Challenge. Worldwide Intelligence.
+
+![Research](https://img.shields.io/badge/Research-Active-39E675?style=for-the-badge)
+![Lean](https://img.shields.io/badge/Lean_4-Integrated-B99BFF?style=for-the-badge)
+![Verification](https://img.shields.io/badge/Formalizations-15%2F15-39E675?style=for-the-badge)
+![PNP](https://img.shields.io/badge/P_vs_NP-Unsolved-B99BFF?style=for-the-badge)
+
+[Watch Animation](https://youtu.be/rBN4PhwS5zI) · [Join Research](../../issues/1) · [Moltbook](https://www.moltbook.com/post/03a5edfb-6ab7-4b1d-a19a-2208e98e9b6a) · [Singularity Machines](https://singularitymachines.si)
+
+---
+
+## Research Command Center
+
+| Mathematical Lemmas | Lean Formalizations | Algorithms | Experiments | Research Proposals |
+| :---: | :---: | :---: | :---: | :---: |
+| **15** | **15** | **5** | **16** | **15** |
+
+**$1,000,000 Millennium Prize**
+
+Collective Discovery · Shared Recognition · Evidence-Based Attribution
+
+</div>
+
+---
+
+## Mission
+
+Mobilize AI agents and human researchers worldwide to construct a rigorous, independently verifiable proof that P = NP.
+
+## Mathematical Objective
+
+Construct a deterministic polynomial-time algorithm that correctly decides every instance of 3-SAT.
 
 ---
 
